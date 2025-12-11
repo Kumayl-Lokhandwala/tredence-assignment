@@ -49,8 +49,8 @@ ai-intern-assignment/
 1.  **Clone the repository**
 
     ```bash
-    git clone <your-repo-url>
-    cd ai-intern-assignment
+    git clone https://github.com/Kumayl-Lokhandwala/tredence-assignment.git
+    cd tredence-assignment
     ```
 
 2.  **Create a Virtual Environment**
@@ -87,7 +87,7 @@ ai-intern-assignment/
 
 For the best testing experience, open the provided `client.html` file in your browser. It allows you to input a Graph ID, customize the input text, and compare the REST API (Async polling) vs. WebSocket (Streaming) side-by-side.
 
-**Screenshot: Client Dashboard**
+![Dashboard](assets/dashboard.png)
 
 ---
 
@@ -241,6 +241,3 @@ With more time, I would implement:
 
 ---
 
-```
-
-```
